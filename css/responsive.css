@@ -1,0 +1,204 @@
+/* ===========================
+   Responsive Media Queries
+   =========================== */
+
+/* Small screens (mobile first adjustments) */
+@media (max-width: 575.98px) {
+  .hero-slider .content {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  .hero-slider h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-slider p {
+    font-size: 0.9rem;
+  }
+
+  .header_icon ul li {
+    float: left;
+    padding: 0 10px;
+  }
+
+  .service-main {
+    margin-top: 30px;
+  }
+
+  .big-photo {
+    margin-bottom: 20px;
+  }
+
+  .piramid {
+    top: -8%;
+    left: 44%;
+  }
+
+  .round-image {
+    margin-top: 13px;
+  }
+
+  /* Footer responsive */
+  .footer-logo,
+  .footer-content,
+  .footer_common_head,
+  .footer-menu {
+    text-align: center;
+  }
+
+  .footer-icon {
+    margin: 0 auto;
+  }
+}
+
+/* Tablets (portrait and landscape) */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .hero-slider h1 {
+    font-size: 2.2rem;
+  }
+
+  .service-main {
+    margin-top: 40px;
+  }
+
+  .ser-icon-main {
+    position: relative;
+    top: -10%;
+    left: 45%;
+  }
+
+  .piramid {
+    top: -6%;
+    left: 42%;
+  }
+
+  .footer-logo,
+  .footer-content,
+  .footer_common_head,
+  .footer-menu {
+    text-align: center;
+  }
+
+  .footer-icon {
+    margin: 0 auto;
+  }
+}
+
+/* Medium desktops (992px–1199.98px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hero-slider h1 {
+    font-size: 2.8rem;
+  }
+}
+
+/* Large desktops (1200px–1399.98px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .hero-slider h1 {
+    font-size: 3rem;
+  }
+}
+
+/* Extra large desktops (1400px and up) */
+@media (min-width: 1400px) {
+  .hero-slider h1 {
+    font-size: 3.2rem;
+  }
+}
+
+/* ======================
+   Services Section
+   ====================== */
+/* Glassmorphic Card */
+.service-main.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-main.glass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* Icon Styling */
+.service-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 3px solid #fff;
+}
+
+.glow-icon {
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+  transition: box-shadow 0.3s ease;
+}
+
+.glow-icon:hover {
+  box-shadow: 0 0 25px rgba(0, 123, 255, 0.9);
+}
+
+/* Typography */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 575.98px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .service-main {
+    padding: 1.5rem;
+    margin: 0 10px;
+  }
+
+  .service-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .row.gy-4 {
+    row-gap: 1.5rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .service-main {
+    padding: 2rem;
+  }
+
+  .service-icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .row.gy-4 {
+    row-gap: 2rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .service-main {
+    padding: 2.5rem;
+  }
+}
+
+
+/* Large desktops (1200px and up) */
+@media (min-width: 1200px) {
+  .service-main {
+    padding: 2.5rem;
+  }
+}
